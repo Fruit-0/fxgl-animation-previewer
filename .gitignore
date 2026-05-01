@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven build output
+target/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependency
+dependency-reduced-pom.xml

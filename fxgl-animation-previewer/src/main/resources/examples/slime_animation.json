@@ -1,0 +1,74 @@
+{
+  "projectName": "slime_animation",
+  "projectFilePath": "projects/slime_animation.json",
+  "createdAt": "2026-04-16T12:00:00",
+  "updatedAt": "2026-04-16T14:30:00",
+  "spriteSheet": {
+    "originalPath": "assets/slime.png",
+    "mergedPath": null,
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "cols": 4,
+    "rows": 2,
+    "totalFrames": 8
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "frameIndices": [0, 1, 2, 3],
+      "frameDuration": 0.1,
+      "loop": true,
+      "framePauseMultipliers": {},
+      "frameEvents": {}
+    },
+    {
+      "name": "attack",
+      "frameIndices": [4, 5, 6, 7],
+      "frameDuration": 0.08,
+      "loop": false,
+      "framePauseMultipliers": {"5": 2.0},
+      "frameEvents": {"5": "attack_hit", "7": "attack_end"}
+    }
+  ],
+  "frameCollisions": {
+    "0": {
+      "hitboxes": [
+        {
+          "type": "HITBOX",
+          "vertices": [
+            {"x": 5.0, "y": 10.0},
+            {"x": 25.0, "y": 10.0},
+            {"x": 25.0, "y": 30.0},
+            {"x": 5.0, "y": 30.0}
+          ]
+        }
+      ],
+      "attackboxes": []
+    },
+    "5": {
+      "hitboxes": [
+        {
+          "type": "HITBOX",
+          "vertices": [
+            {"x": 8.0, "y": 12.0},
+            {"x": 28.0, "y": 12.0},
+            {"x": 28.0, "y": 32.0},
+            {"x": 8.0, "y": 32.0}
+          ]
+        }
+      ],
+      "attackboxes": [
+        {
+          "type": "ATTACKBOX",
+          "vertices": [
+            {"x": 20.0, "y": 5.0},
+            {"x": 40.0, "y": 15.0},
+            {"x": 35.0, "y": 25.0},
+            {"x": 15.0, "y": 15.0}
+          ]
+        }
+      ]
+    }
+  },
+  "modifiedFrames": {}
+}
